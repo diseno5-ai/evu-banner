@@ -1,3 +1,13 @@
+// Auto-carga el CSS del login
+(function(){
+  var link = document.createElement('link');
+  link.rel = 'stylesheet';
+  link.href = 'https://cdn.jsdelivr.net/gh/diseno5-ai/evu-banner@main/evu-login-custom.css';
+  document.head.appendChild(link);
+})();
+
+
+
 /**
  * EVU – Login Animation
  * Inyecta canvas animado (malla + partículas) en aside.login-layout-left
